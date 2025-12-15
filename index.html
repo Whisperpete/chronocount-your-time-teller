@@ -84,12 +84,17 @@
     </main>
 
     <footer class="text-center py-6 text-gray-500 text-sm">
-        <p>© 2023 ChronoCount | Made with <i data-feather="heart" class="w-4 h-4 inline text-red-500"></i> for time enthusiasts</p>
+        <p>&copy; <span id="currentYear"></span> ChronoCount | Made with <i data-feather="heart" class="w-4 h-4 inline text-red-500"></i> for time enthusiasts</p>
+        <p>Created By <strong>Calpeters Clerkson</strong></p>
     </footer>
 
     <script>
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
         feather.replace();
     </script>
 <script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
 </body>
+
 </html>
